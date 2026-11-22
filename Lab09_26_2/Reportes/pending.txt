@@ -1,0 +1,48 @@
+==================== PENDING PACKAGES ====================
+PACKAGE TYPE: STANDARD
+Package: P005
+Distance: 350.00 km
+Total Weight: 24.20 kg
+Total Value: S/.7330.00
+Shipping cost: S/.75.90
+Status: PENDING
+
+Products:
+Code      Name              Weight       Value
+PR011     Tablet              0.60     1200.00
+PR010     Printer             6.00      950.00
+PR009     Keyboard            0.80      250.00
+PR008     FrozenMeat          3.00      120.00
+PR007     IceCream            1.50       45.00
+PR006     Monitor             5.00      850.00
+PR005     Milk                1.00       25.00
+PR004     Cheese              1.50       90.00
+PR003     Salmon              2.00      180.00
+PR002     Mouse               0.30      120.00
+PR001     Laptop              2.50     3500.00
+-------------------------------------------------------------
+PACKAGE TYPE: REFRIGERATED
+Package: P006
+Distance: 120.00 km
+Total Weight: 25.70 kg
+Total Value: S/.7385.00
+Shipping cost: S/.67.40
+Status: PENDING
+
+Products:
+Code      Name              Weight       Value
+PR013     Butter              0.50       25.00
+PR012     Yogurt              1.00       30.00
+PR011     Tablet              0.60     1200.00
+PR010     Printer             6.00      950.00
+PR009     Keyboard            0.80      250.00
+PR008     FrozenMeat          3.00      120.00
+PR007     IceCream            1.50       45.00
+PR006     Monitor             5.00      850.00
+PR005     Milk                1.00       25.00
+PR004     Cheese              1.50       90.00
+PR003     Salmon              2.00      180.00
+PR002     Mouse               0.30      120.00
+PR001     Laptop              2.50     3500.00
+-------------------------------------------------------------
+TOTAL PENDING PACKAGES: 2

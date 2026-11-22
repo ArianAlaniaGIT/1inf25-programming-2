@@ -1,0 +1,67 @@
+==================== DISPATCHED PACKAGES ====================
+PACKAGE TYPE: STANDARD
+Package: P001
+Distance: 90.00 km
+Total Weight: 2.80 kg
+Total Value: S/.3620.00
+Shipping cost: S/.20.10
+Status: DISPATCHED
+
+Products:
+Code      Name              Weight       Value
+PR002     Mouse               0.30      120.00
+PR001     Laptop              2.50     3500.00
+-------------------------------------------------------------
+PACKAGE TYPE: REFRIGERATED
+Package: P002
+Distance: 150.00 km
+Total Weight: 7.30 kg
+Total Value: S/.3915.00
+Shipping cost: S/.32.10
+Status: DISPATCHED
+
+Products:
+Code      Name              Weight       Value
+PR005     Milk                1.00       25.00
+PR004     Cheese              1.50       90.00
+PR003     Salmon              2.00      180.00
+PR002     Mouse               0.30      120.00
+PR001     Laptop              2.50     3500.00
+-------------------------------------------------------------
+PACKAGE TYPE: STANDARD
+Package: P003
+Distance: 200.00 km
+Total Weight: 12.30 kg
+Total Value: S/.4765.00
+Shipping cost: S/.44.60
+Status: DISPATCHED
+
+Products:
+Code      Name              Weight       Value
+PR006     Monitor             5.00      850.00
+PR005     Milk                1.00       25.00
+PR004     Cheese              1.50       90.00
+PR003     Salmon              2.00      180.00
+PR002     Mouse               0.30      120.00
+PR001     Laptop              2.50     3500.00
+-------------------------------------------------------------
+PACKAGE TYPE: REFRIGERATED
+Package: P004
+Distance: 80.00 km
+Total Weight: 16.80 kg
+Total Value: S/.4930.00
+Shipping cost: S/.47.60
+Status: DISPATCHED
+
+Products:
+Code      Name              Weight       Value
+PR008     FrozenMeat          3.00      120.00
+PR007     IceCream            1.50       45.00
+PR006     Monitor             5.00      850.00
+PR005     Milk                1.00       25.00
+PR004     Cheese              1.50       90.00
+PR003     Salmon              2.00      180.00
+PR002     Mouse               0.30      120.00
+PR001     Laptop              2.50     3500.00
+-------------------------------------------------------------
+TOTAL DISPATCHED PACKAGES: 4
