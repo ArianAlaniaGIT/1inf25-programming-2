@@ -1,0 +1,62 @@
+======================================================================================================================================================
+                                                       REPORTE DE USUARIOS - COMPRAS WEB DEL DIA
+======================================================================================================================================================
+ID           Nombre Completo                     DNI        Telefono               Email     
+------------------------------------------------------------------------------------------------------------------------------------------------------
+1001      Carla_Sotomayor_Porras              74135214      986665214      csotomayor@packmart.com
+  Compras: 
+   - YAPE          | 10001   Avena_Pacifico              | Cant: 20  | P.Unit:   26.75 | Subtotal:   535.00 | Dscto 5%        | Final:   508.25
+   - YAPE          | 10008   Arena_Gato_Amazonia         | Cant: 2   | P.Unit:   46.01 | Subtotal:    92.02 | Dscto 5%        | Final:    87.42
+   - YAPE          | 10013   Barra_Energetica_Costa      | Cant: 10  | P.Unit:   51.36 | Subtotal:   513.60 | Dscto 5%        | Final:   487.92
+   - TRANSFERENCIA | 10011   Lejia_Norte                 | Cant: 5   | P.Unit:   46.01 | Subtotal:   230.05 | Recargo 3%      | Final:   236.95
+Costo total: 1320.54
+
+1002      Paolo_Rodriguez_Naranjo             98541265      974448561      prodriguez@packmart.com
+  Compras: 
+   - TRANSFERENCIA | 10010   Agua_Inti                   | Cant: 6   | P.Unit:   31.03 | Subtotal:   186.18 | Recargo 3%      | Final:   191.77
+   - TRANSFERENCIA | 10009   Azucar_Sierra               | Cant: 1   | P.Unit:   70.62 | Subtotal:    70.62 | Recargo 3%      | Final:    72.74
+   - EFECTIVO      | 10007   Cuaderno_Kantu              | Cant: 4   | P.Unit:   27.82 | Subtotal:   111.28 | Sin ajuste      | Final:   111.28
+Costo total: 375.78
+
+1003      Maria_Mendoza_Melon                 74135214      924528751      csotomayor@packmart.com
+  Compras: 
+   - EFECTIVO      | 10005   Cereal_Pacifico             | Cant: 15  | P.Unit:   46.01 | Subtotal:   690.15 | Sin ajuste      | Final:   690.15
+   - YAPE          | 10001   Avena_Pacifico              | Cant: 3   | P.Unit:   26.75 | Subtotal:    80.25 | Dscto 5%        | Final:    76.24
+   - EFECTIVO      | 10004   Alcohol_Gel_Valle           | Cant: 2   | P.Unit:   48.15 | Subtotal:    96.30 | Sin ajuste      | Final:    96.30
+   - TRANSFERENCIA | 10002   Bebida_Isotonica_Costa      | Cant: 1   | P.Unit:   59.92 | Subtotal:    59.92 | Recargo 3%      | Final:    61.72
+Costo total: 924.41
+
+1004      Juan_Wo_Ching                       74135214      987412584      csotomayor@packmart.com
+  Compras: 
+   - TRANSFERENCIA | 10011   Lejia_Norte                 | Cant: 1   | P.Unit:   46.01 | Subtotal:    46.01 | Recargo 3%      | Final:    47.39
+   - YAPE          | 10005   Cereal_Pacifico             | Cant: 2   | P.Unit:   46.01 | Subtotal:    92.02 | Dscto 5%        | Final:    87.42
+   - TRANSFERENCIA | 10019   Suavizante_Central          | Cant: 10  | P.Unit:   33.17 | Subtotal:   331.70 | Recargo 3%      | Final:   341.65
+Costo total: 476.46
+
+1005      Pedro_Paz_Blas                      74135214      963685241      csotomayor@packmart.com
+  Compras: 
+   - TRANSFERENCIA | 10017   Sal_Central                 | Cant: 4   | P.Unit:    3.21 | Subtotal:    12.84 | Recargo 3%      | Final:    13.23
+   - YAPE          | 10012   Papel_Higienico_Norte       | Cant: 6   | P.Unit:   38.52 | Subtotal:   231.12 | Dscto 5%        | Final:   219.56
+Costo total: 232.79
+
+1006      Annie_Ruiz_Nico                     74135214      947558147      csotomayor@packmart.com
+  Compras: 
+   - TRANSFERENCIA | 10014   Maiz_Dulce_Andes            | Cant: 2   | P.Unit:    4.28 | Subtotal:     8.56 | Recargo 3%      | Final:     8.82
+   - EFECTIVO      | 10018   Gaseosa_Sol                 | Cant: 1   | P.Unit:   68.48 | Subtotal:    68.48 | Sin ajuste      | Final:    68.48
+   - YAPE          | 10003   Jabon_Liquido_Amazonia      | Cant: 3   | P.Unit:   37.45 | Subtotal:   112.35 | Dscto 5%        | Final:   106.73
+   - EFECTIVO      | 10009   Azucar_Sierra               | Cant: 2   | P.Unit:   70.62 | Subtotal:   141.24 | Sin ajuste      | Final:   141.24
+   - EFECTIVO      | 10001   Avena_Pacifico              | Cant: 1   | P.Unit:   26.75 | Subtotal:    26.75 | Sin ajuste      | Final:    26.75
+Costo total: 352.02
+
+1007      Magaly_Prado_Guerra                 74135214      966122543      csotomayor@packmart.com
+  Compras: 
+   - EFECTIVO      | 10006   Salsa_de_Tomate_Amazonia    | Cant: 1   | P.Unit:   29.96 | Subtotal:    29.96 | Sin ajuste      | Final:    29.96
+   - EFECTIVO      | 10008   Arena_Gato_Amazonia         | Cant: 3   | P.Unit:   46.01 | Subtotal:   138.03 | Sin ajuste      | Final:   138.03
+   - YAPE          | 10002   Bebida_Isotonica_Costa      | Cant: 1   | P.Unit:   59.92 | Subtotal:    59.92 | Dscto 5%        | Final:    56.92
+   - TRANSFERENCIA | 10007   Cuaderno_Kantu              | Cant: 2   | P.Unit:   27.82 | Subtotal:    55.64 | Recargo 3%      | Final:    57.31
+   - YAPE          | 10011   Lejia_Norte                 | Cant: 1   | P.Unit:   46.01 | Subtotal:    46.01 | Dscto 5%        | Final:    43.71
+Costo total: 325.93
+
+======================================================================================================================================================
+TOTAL DEL DIA:  4007.93  (Compras Registradas: 26)
+======================================================================================================================================================
