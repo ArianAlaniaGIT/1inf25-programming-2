@@ -1,0 +1,801 @@
+==================================================
+REGISTRO DE INFRACCION DE TRANSITO
+==================================================
+Código de Infracción: M20
+Monto de la Multa: S/.963.0
+Puntos en Licencia: 50
+==================================================
+DESTINATARIO DE LA INFRACCIÓN: 
+==================================================
+DNI: 80123456
+Nombres: Pedro
+Apellidos: Sánchez_Flores
+Dirección: Av_Brasil_789_Magdalena
+==================================================
+DATOS DEL VEHÍCULO: 
+==================================================
+Placa: LBN-673
+Marca: Chevrolet
+Modelo: Aveo
+Año de Fabricación: 2022
+Categoría: Sedan
+==================================================
+DATOS DE LA CAPTURA ELECTRÓNICA: 
+Placa: LBN-673
+Velocidad: 83.1 km/h
+Ubicación: Lat -11.98, Lon -77.11
+Región: Lima
+Provincia: Lima
+Kilómetro: 65
+Fecha: 29/06/2025
+Hora: 10:15
+Código Cámara: CAM009
+==================================================
+REGISTRO DE INFRACCION DE TRANSITO
+==================================================
+Código de Infracción: M20
+Monto de la Multa: S/.963.0
+Puntos en Licencia: 50
+==================================================
+DESTINATARIO DE LA INFRACCIÓN: 
+==================================================
+DNI: 76543210
+Nombres: Carlos
+Apellidos: Pérez_García
+Dirección: Av_Arequipa_1234_Lima
+==================================================
+DATOS DEL VEHÍCULO: 
+==================================================
+Placa: RKT-529
+Marca: Toyota
+Modelo: Corolla
+Año de Fabricación: 2018
+Categoría: Sedan
+==================================================
+DATOS DE LA CAPTURA ELECTRÓNICA: 
+Placa: RKT-529
+Velocidad: 95.0 km/h
+Ubicación: Lat -11.62, Lon -77.26
+Región: Lima
+Provincia: Chancay
+Kilómetro: 86
+Fecha: 30/06/2025
+Hora: 09:00
+Código Cámara: CAM013
+==================================================
+REGISTRO DE INFRACCION DE TRANSITO
+==================================================
+Código de Infracción: M20
+Monto de la Multa: S/.963.0
+Puntos en Licencia: 50
+==================================================
+DESTINATARIO DE LA INFRACCIÓN: 
+==================================================
+DNI: 72451236
+Nombres: Lucía
+Apellidos: Ramírez_Torres
+Dirección: Jr_Carabaya_456_Cercado_de_Lima
+==================================================
+DATOS DEL VEHÍCULO: 
+==================================================
+Placa: WPM-374
+Marca: Honda
+Modelo: Civic
+Año de Fabricación: 2020
+Categoría: Coupe
+==================================================
+DATOS DE LA CAPTURA ELECTRÓNICA: 
+Placa: WPM-374
+Velocidad: 110.0 km/h
+Ubicación: Lat -11.61, Lon -77.27
+Región: Lima
+Provincia: Chancay
+Kilómetro: 88
+Fecha: 30/06/2025
+Hora: 15:00
+Código Cámara: CAM014
+==================================================
+REGISTRO DE INFRACCION DE TRANSITO
+==================================================
+Código de Infracción: M20
+Monto de la Multa: S/.963.0
+Puntos en Licencia: 50
+==================================================
+DESTINATARIO DE LA INFRACCIÓN: 
+==================================================
+DNI: 80123456
+Nombres: Pedro
+Apellidos: Sánchez_Flores
+Dirección: Av_Brasil_789_Magdalena
+==================================================
+DATOS DEL VEHÍCULO: 
+==================================================
+Placa: QVL-685
+Marca: Nissan
+Modelo: Sentra
+Año de Fabricación: 2021
+Categoría: Sedan
+==================================================
+DATOS DE LA CAPTURA ELECTRÓNICA: 
+Placa: QVL-685
+Velocidad: 98.0 km/h
+Ubicación: Lat -11.6, Lon -77.28
+Región: Lima
+Provincia: Chancay
+Kilómetro: 90
+Fecha: 30/06/2025
+Hora: 10:00
+Código Cámara: CAM015
+==================================================
+REGISTRO DE INFRACCION DE TRANSITO
+==================================================
+Código de Infracción: M20
+Monto de la Multa: S/.963.0
+Puntos en Licencia: 50
+==================================================
+DESTINATARIO DE LA INFRACCIÓN: 
+==================================================
+DNI: 71239874
+Nombres: Ana
+Apellidos: Castro_Rodríguez
+Dirección: Calle_Los_Laureles_321_San_Isidro
+==================================================
+DATOS DEL VEHÍCULO: 
+==================================================
+Placa: ZGN-742
+Marca: Ford
+Modelo: Escape
+Año de Fabricación: 2022
+Categoría: SUV
+==================================================
+DATOS DE LA CAPTURA ELECTRÓNICA: 
+Placa: ZGN-742
+Velocidad: 150.0 km/h
+Ubicación: Lat -11.59, Lon -77.29
+Región: Lima
+Provincia: Chancay
+Kilómetro: 92
+Fecha: 30/06/2025
+Hora: 11:30
+Código Cámara: CAM016
+==================================================
+REGISTRO DE INFRACCION DE TRANSITO
+==================================================
+Código de Infracción: M20
+Monto de la Multa: S/.963.0
+Puntos en Licencia: 50
+==================================================
+DESTINATARIO DE LA INFRACCIÓN: 
+==================================================
+DNI: 75412365
+Nombres: Miguel
+Apellidos: Vargas_Díaz
+Dirección: Av_Javier_Prado_654_La_Molina
+==================================================
+DATOS DEL VEHÍCULO: 
+==================================================
+Placa: LMF-917
+Marca: Kia
+Modelo: Sportage
+Año de Fabricación: 2023
+Categoría: SUV
+==================================================
+DATOS DE LA CAPTURA ELECTRÓNICA: 
+Placa: LMF-917
+Velocidad: 115.0 km/h
+Ubicación: Lat -11.58, Lon -77.3
+Región: Lima
+Provincia: Chancay
+Kilómetro: 95
+Fecha: 30/06/2025
+Hora: 18:00
+Código Cámara: CAM017
+==================================================
+REGISTRO DE INFRACCION DE TRANSITO
+==================================================
+Código de Infracción: M20
+Monto de la Multa: S/.963.0
+Puntos en Licencia: 50
+==================================================
+DESTINATARIO DE LA INFRACCIÓN: 
+==================================================
+DNI: 71234598
+Nombres: María
+Apellidos: Díaz_Ramírez
+Dirección: Av_El_Sol_123_Cusco
+==================================================
+DATOS DEL VEHÍCULO: 
+==================================================
+Placa: XDP-408
+Marca: Yamaha
+Modelo: FZ25
+Año de Fabricación: 2023
+Categoría: Motocicleta
+==================================================
+DATOS DE LA CAPTURA ELECTRÓNICA: 
+Placa: XDP-408
+Velocidad: 90.0 km/h
+Ubicación: Lat -11.57, Lon -77.31
+Región: Lima
+Provincia: Chancay
+Kilómetro: 98
+Fecha: 30/06/2025
+Hora: 07:00
+Código Cámara: CAM018
+==================================================
+REGISTRO DE INFRACCION DE TRANSITO
+==================================================
+Código de Infracción: G29
+Monto de la Multa: S/.428.0
+Puntos en Licencia: 50
+==================================================
+DESTINATARIO DE LA INFRACCIÓN: 
+==================================================
+DNI: 85678923
+Nombres: Carmen
+Apellidos: Flores_Sánchez
+Dirección: Calle_Grau_321_Arequipa
+==================================================
+DATOS DEL VEHÍCULO: 
+==================================================
+Placa: MKN-940
+Marca: Volkswagen
+Modelo: Saveiro
+Año de Fabricación: 2020
+Categoría: Camioneta
+==================================================
+DATOS DE LA CAPTURA ELECTRÓNICA: 
+Placa: MKN-940
+Velocidad: 55.0 km/h
+Ubicación: Lat -11.43, Lon -77.42
+Región: Lima
+Provincia: Huacho
+Kilómetro: 135
+Fecha: 29/06/2025
+Hora: 13:20
+Código Cámara: CAM027
+==================================================
+REGISTRO DE INFRACCION DE TRANSITO
+==================================================
+Código de Infracción: M20
+Monto de la Multa: S/.963.0
+Puntos en Licencia: 50
+==================================================
+DESTINATARIO DE LA INFRACCIÓN: 
+==================================================
+DNI: 83456713
+Nombres: Bruno
+Apellidos: Gutierrez_Lopez
+Dirección: Jr_Santa_Rosa_147_Chiclayo
+==================================================
+DATOS DEL VEHÍCULO: 
+==================================================
+Placa: BPR-317
+Marca: Mercedes_Benz
+Modelo: GLA
+Año de Fabricación: 2021
+Categoría: SUV
+==================================================
+DATOS DE LA CAPTURA ELECTRÓNICA: 
+Placa: BPR-317
+Velocidad: 95.0 km/h
+Ubicación: Lat -11.36, Lon -77.49
+Región: Lima
+Provincia: Huacho
+Kilómetro: 152
+Fecha: 29/06/2025
+Hora: 05:10
+Código Cámara: CAM034
+==================================================
+REGISTRO DE INFRACCION DE TRANSITO
+==================================================
+Código de Infracción: G29
+Monto de la Multa: S/.428.0
+Puntos en Licencia: 50
+==================================================
+DESTINATARIO DE LA INFRACCIÓN: 
+==================================================
+DNI: 85678923
+Nombres: Carmen
+Apellidos: Flores_Sánchez
+Dirección: Calle_Grau_321_Arequipa
+==================================================
+DATOS DEL VEHÍCULO: 
+==================================================
+Placa: MKN-940
+Marca: Volkswagen
+Modelo: Saveiro
+Año de Fabricación: 2020
+Categoría: Camioneta
+==================================================
+DATOS DE LA CAPTURA ELECTRÓNICA: 
+Placa: MKN-940
+Velocidad: 50.0 km/h
+Ubicación: Lat -11.33, Lon -77.52
+Región: Lima
+Provincia: Huaura
+Kilómetro: 160
+Fecha: 30/06/2025
+Hora: 13:30
+Código Cámara: CAM037
+==================================================
+REGISTRO DE INFRACCION DE TRANSITO
+==================================================
+Código de Infracción: M20
+Monto de la Multa: S/.963.0
+Puntos en Licencia: 50
+==================================================
+DESTINATARIO DE LA INFRACCIÓN: 
+==================================================
+DNI: 85678923
+Nombres: Carmen
+Apellidos: Flores_Sánchez
+Dirección: Calle_Grau_321_Arequipa
+==================================================
+DATOS DEL VEHÍCULO: 
+==================================================
+Placa: KZP-507
+Marca: Volkswagen
+Modelo: Amarok
+Año de Fabricación: 2022
+Categoría: Camion
+==================================================
+DATOS DE LA CAPTURA ELECTRÓNICA: 
+Placa: KZP-507
+Velocidad: 65.0 km/h
+Ubicación: Lat -11.23, Lon -77.62
+Región: Lima
+Provincia: Huaura
+Kilómetro: 185
+Fecha: 29/06/2025
+Hora: 12:50
+Código Cámara: CAM047
+==================================================
+REGISTRO DE INFRACCION DE TRANSITO
+==================================================
+Código de Infracción: M20
+Monto de la Multa: S/.963.0
+Puntos en Licencia: 50
+==================================================
+DESTINATARIO DE LA INFRACCIÓN: 
+==================================================
+DNI: 74569812
+Nombres: Rosa
+Apellidos: Rodríguez_Pérez
+Dirección: Av_Grau_654_Trujillo
+==================================================
+DATOS DEL VEHÍCULO: 
+==================================================
+Placa: HPQ-368
+Marca: Case_IH
+Modelo: 1455
+Año de Fabricación: 2019
+Categoría: Tractor
+==================================================
+DATOS DE LA CAPTURA ELECTRÓNICA: 
+Placa: HPQ-368
+Velocidad: 70.0 km/h
+Ubicación: Lat -11.22, Lon -77.63
+Región: Lima
+Provincia: Huaura
+Kilómetro: 188
+Fecha: 29/06/2025
+Hora: 22:00
+Código Cámara: CAM048
+==================================================
+REGISTRO DE INFRACCION DE TRANSITO
+==================================================
+Código de Infracción: M20
+Monto de la Multa: S/.963.0
+Puntos en Licencia: 50
+==================================================
+DESTINATARIO DE LA INFRACCIÓN: 
+==================================================
+DNI: 76543211
+Nombres: Diego
+Apellidos: Ramos_Herrera
+Dirección: Av_Colonial_321_Callao
+==================================================
+DATOS DEL VEHÍCULO: 
+==================================================
+Placa: FVL-841
+Marca: Toyota
+Modelo: Hilux
+Año de Fabricación: 2021
+Categoría: Camioneta
+==================================================
+DATOS DE LA CAPTURA ELECTRÓNICA: 
+Placa: FVL-841
+Velocidad: 125.0 km/h
+Ubicación: Lat -11.21, Lon -77.64
+Región: Lima
+Provincia: Huaura
+Kilómetro: 190
+Fecha: 29/06/2025
+Hora: 07:00
+Código Cámara: CAM049
+==================================================
+REGISTRO DE INFRACCION DE TRANSITO
+==================================================
+Código de Infracción: M20
+Monto de la Multa: S/.963.0
+Puntos en Licencia: 50
+==================================================
+DESTINATARIO DE LA INFRACCIÓN: 
+==================================================
+DNI: 83456712
+Nombres: José
+Apellidos: García_Vargas
+Dirección: Jr_Amazonas_456_Iquitos
+==================================================
+DATOS DEL VEHÍCULO: 
+==================================================
+Placa: BSQ-374
+Marca: Mercedes_Benz
+Modelo: Sprinter
+Año de Fabricación: 2022
+Categoría: Ambulancia
+==================================================
+DATOS DE LA CAPTURA ELECTRÓNICA: 
+Placa: BSQ-374
+Velocidad: 85.0 km/h
+Ubicación: Lat -10.74, Lon -77.92
+Región: Lima
+Provincia: Pativilca
+Kilómetro: 228
+Fecha: 30/06/2025
+Hora: 21:30
+Código Cámara: CAM065
+==================================================
+REGISTRO DE INFRACCION DE TRANSITO
+==================================================
+Código de Infracción: M20
+Monto de la Multa: S/.963.0
+Puntos en Licencia: 50
+==================================================
+DESTINATARIO DE LA INFRACCIÓN: 
+==================================================
+DNI: 85678923
+Nombres: Carmen
+Apellidos: Flores_Sánchez
+Dirección: Calle_Grau_321_Arequipa
+==================================================
+DATOS DEL VEHÍCULO: 
+==================================================
+Placa: MKN-940
+Marca: Volkswagen
+Modelo: Saveiro
+Año de Fabricación: 2020
+Categoría: Camioneta
+==================================================
+DATOS DE LA CAPTURA ELECTRÓNICA: 
+Placa: MKN-940
+Velocidad: 90.0 km/h
+Ubicación: Lat -10.72, Lon -77.94
+Región: Lima
+Provincia: Pativilca
+Kilómetro: 232
+Fecha: 30/06/2025
+Hora: 13:30
+Código Cámara: CAM067
+==================================================
+REGISTRO DE INFRACCION DE TRANSITO
+==================================================
+Código de Infracción: M20
+Monto de la Multa: S/.963.0
+Puntos en Licencia: 50
+==================================================
+DESTINATARIO DE LA INFRACCIÓN: 
+==================================================
+DNI: 74569813
+Nombres: Daniela
+Apellidos: Chavez_Miranda
+Dirección: Av_Los_Proceres_741_Huancayo
+==================================================
+DATOS DEL VEHÍCULO: 
+==================================================
+Placa: HLP-482
+Marca: Volkswagen
+Modelo: Golf
+Año de Fabricación: 2019
+Categoría: Sedan
+==================================================
+DATOS DE LA CAPTURA ELECTRÓNICA: 
+Placa: HLP-482
+Velocidad: 105.0 km/h
+Ubicación: Lat -10.62, Lon -78.04
+Región: Lima
+Provincia: Pativilca
+Kilómetro: 258
+Fecha: 29/06/2025
+Hora: 23:40
+Código Cámara: CAM077
+==================================================
+REGISTRO DE INFRACCION DE TRANSITO
+==================================================
+Código de Infracción: M20
+Monto de la Multa: S/.963.0
+Puntos en Licencia: 50
+==================================================
+DESTINATARIO DE LA INFRACCIÓN: 
+==================================================
+DNI: 74569813
+Nombres: Daniela
+Apellidos: Chavez_Miranda
+Dirección: Av_Los_Proceres_741_Huancayo
+==================================================
+DATOS DEL VEHÍCULO: 
+==================================================
+Placa: HLP-482
+Marca: Volkswagen
+Modelo: Golf
+Año de Fabricación: 2019
+Categoría: Sedan
+==================================================
+DATOS DE LA CAPTURA ELECTRÓNICA: 
+Placa: HLP-482
+Velocidad: 110.0 km/h
+Ubicación: Lat -10.58, Lon -78.08
+Región: Lima
+Provincia: Pativilca
+Kilómetro: 268
+Fecha: 30/06/2025
+Hora: 00:00
+Código Cámara: CAM081
+==================================================
+REGISTRO DE INFRACCION DE TRANSITO
+==================================================
+Código de Infracción: M20
+Monto de la Multa: S/.963.0
+Puntos en Licencia: 50
+==================================================
+DESTINATARIO DE LA INFRACCIÓN: 
+==================================================
+DNI: 79213457
+Nombres: Valeria
+Apellidos: Soto_Alvarez
+Dirección: Av_Los_Incas_358_Huaraz
+==================================================
+DATOS DEL VEHÍCULO: 
+==================================================
+Placa: VDL-658
+Marca: Ford
+Modelo: F-150
+Año de Fabricación: 2022
+Categoría: Camion
+==================================================
+DATOS DE LA CAPTURA ELECTRÓNICA: 
+Placa: VDL-658
+Velocidad: 88.0 km/h
+Ubicación: Lat -10.56, Lon -78.1
+Región: Lima
+Provincia: Pativilca
+Kilómetro: 272
+Fecha: 30/06/2025
+Hora: 03:00
+Código Cámara: CAM083
+==================================================
+REGISTRO DE INFRACCION DE TRANSITO
+==================================================
+Código de Infracción: G29
+Monto de la Multa: S/.428.0
+Puntos en Licencia: 50
+==================================================
+DESTINATARIO DE LA INFRACCIÓN: 
+==================================================
+DNI: 74569813
+Nombres: Daniela
+Apellidos: Chavez_Miranda
+Dirección: Av_Los_Proceres_741_Huancayo
+==================================================
+DATOS DEL VEHÍCULO: 
+==================================================
+Placa: HLD-482
+Marca: Volkswagen
+Modelo: Amarok
+Año de Fabricación: 2022
+Categoría: Camion
+==================================================
+DATOS DE LA CAPTURA ELECTRÓNICA: 
+Placa: HLD-482
+Velocidad: 90.0 km/h
+Ubicación: Lat -10.54, Lon -78.12
+Región: Lima
+Provincia: Pativilca
+Kilómetro: 278
+Fecha: 30/06/2025
+Hora: 21:00
+Código Cámara: CAM085
+==================================================
+REGISTRO DE INFRACCION DE TRANSITO
+==================================================
+Código de Infracción: M20
+Monto de la Multa: S/.963.0
+Puntos en Licencia: 50
+==================================================
+DESTINATARIO DE LA INFRACCIÓN: 
+==================================================
+DNI: 74569813
+Nombres: Daniela
+Apellidos: Chavez_Miranda
+Dirección: Av_Los_Proceres_741_Huancayo
+==================================================
+DATOS DEL VEHÍCULO: 
+==================================================
+Placa: HLP-482
+Marca: Volkswagen
+Modelo: Golf
+Año de Fabricación: 2019
+Categoría: Sedan
+==================================================
+DATOS DE LA CAPTURA ELECTRÓNICA: 
+Placa: HLP-482
+Velocidad: 105.0 km/h
+Ubicación: Lat -10.38, Lon -78.16
+Región: Ancash
+Provincia: Huarmey
+Kilómetro: 294
+Fecha: 29/06/2025
+Hora: 00:30
+Código Cámara: CAM089
+==================================================
+REGISTRO DE INFRACCION DE TRANSITO
+==================================================
+Código de Infracción: M20
+Monto de la Multa: S/.963.0
+Puntos en Licencia: 50
+==================================================
+DESTINATARIO DE LA INFRACCIÓN: 
+==================================================
+DNI: 79213457
+Nombres: Valeria
+Apellidos: Soto_Alvarez
+Dirección: Av_Los_Incas_358_Huaraz
+==================================================
+DATOS DEL VEHÍCULO: 
+==================================================
+Placa: VDL-658
+Marca: Ford
+Modelo: F-150
+Año de Fabricación: 2022
+Categoría: Camion
+==================================================
+DATOS DE LA CAPTURA ELECTRÓNICA: 
+Placa: VDL-658
+Velocidad: 88.0 km/h
+Ubicación: Lat -10.37, Lon -78.17
+Región: Ancash
+Provincia: Huarmey
+Kilómetro: 295
+Fecha: 29/06/2025
+Hora: 03:00
+Código Cámara: CAM090
+==================================================
+REGISTRO DE INFRACCION DE TRANSITO
+==================================================
+Código de Infracción: G29
+Monto de la Multa: S/.428.0
+Puntos en Licencia: 50
+==================================================
+DESTINATARIO DE LA INFRACCIÓN: 
+==================================================
+DNI: 74569813
+Nombres: Daniela
+Apellidos: Chavez_Miranda
+Dirección: Av_Los_Proceres_741_Huancayo
+==================================================
+DATOS DEL VEHÍCULO: 
+==================================================
+Placa: HLD-482
+Marca: Volkswagen
+Modelo: Amarok
+Año de Fabricación: 2022
+Categoría: Camion
+==================================================
+DATOS DE LA CAPTURA ELECTRÓNICA: 
+Placa: HLD-482
+Velocidad: 90.0 km/h
+Ubicación: Lat -10.35, Lon -78.19
+Región: Ancash
+Provincia: Huarmey
+Kilómetro: 297
+Fecha: 29/06/2025
+Hora: 21:00
+Código Cámara: CAM092
+==================================================
+REGISTRO DE INFRACCION DE TRANSITO
+==================================================
+Código de Infracción: M20
+Monto de la Multa: S/.963.0
+Puntos en Licencia: 50
+==================================================
+DESTINATARIO DE LA INFRACCIÓN: 
+==================================================
+DNI: 74569813
+Nombres: Daniela
+Apellidos: Chavez_Miranda
+Dirección: Av_Los_Proceres_741_Huancayo
+==================================================
+DATOS DEL VEHÍCULO: 
+==================================================
+Placa: HLP-482
+Marca: Volkswagen
+Modelo: Golf
+Año de Fabricación: 2019
+Categoría: Sedan
+==================================================
+DATOS DE LA CAPTURA ELECTRÓNICA: 
+Placa: HLP-482
+Velocidad: 105.0 km/h
+Ubicación: Lat -10.31, Lon -78.23
+Región: Ancash
+Provincia: Huarmey
+Kilómetro: 299
+Fecha: 30/06/2025
+Hora: 00:30
+Código Cámara: CAM096
+==================================================
+REGISTRO DE INFRACCION DE TRANSITO
+==================================================
+Código de Infracción: M20
+Monto de la Multa: S/.963.0
+Puntos en Licencia: 50
+==================================================
+DESTINATARIO DE LA INFRACCIÓN: 
+==================================================
+DNI: 79213457
+Nombres: Valeria
+Apellidos: Soto_Alvarez
+Dirección: Av_Los_Incas_358_Huaraz
+==================================================
+DATOS DEL VEHÍCULO: 
+==================================================
+Placa: VDL-658
+Marca: Ford
+Modelo: F-150
+Año de Fabricación: 2022
+Categoría: Camion
+==================================================
+DATOS DE LA CAPTURA ELECTRÓNICA: 
+Placa: VDL-658
+Velocidad: 88.0 km/h
+Ubicación: Lat -10.3, Lon -78.24
+Región: Ancash
+Provincia: Huarmey
+Kilómetro: 300
+Fecha: 30/06/2025
+Hora: 03:00
+Código Cámara: CAM097
+==================================================
+REGISTRO DE INFRACCION DE TRANSITO
+==================================================
+Código de Infracción: G29
+Monto de la Multa: S/.428.0
+Puntos en Licencia: 50
+==================================================
+DESTINATARIO DE LA INFRACCIÓN: 
+==================================================
+DNI: 74569813
+Nombres: Daniela
+Apellidos: Chavez_Miranda
+Dirección: Av_Los_Proceres_741_Huancayo
+==================================================
+DATOS DEL VEHÍCULO: 
+==================================================
+Placa: HLD-482
+Marca: Volkswagen
+Modelo: Amarok
+Año de Fabricación: 2022
+Categoría: Camion
+==================================================
+DATOS DE LA CAPTURA ELECTRÓNICA: 
+Placa: HLD-482
+Velocidad: 90.0 km/h
+Ubicación: Lat -10.28, Lon -78.26
+Región: Ancash
+Provincia: Huarmey
+Kilómetro: 300
+Fecha: 30/06/2025
+Hora: 21:00
+Código Cámara: CAM099
+==================================================
